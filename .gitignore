@@ -1,0 +1,16 @@
+# 本地虚拟环境与 Python 缓存
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Python 构建和可编辑安装生成的文件
+*.egg-info/
+build/
+dist/
+
+# 本地配置与密钥，只保留空白模板
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
