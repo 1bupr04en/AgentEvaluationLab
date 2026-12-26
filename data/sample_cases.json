@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Python 中获取列表长度的内置函数叫什么？",
+    "expected": "len",
+    "actual": "len"
+  },
+  {
+    "question": "SQL 中用于排序的子句是什么？",
+    "expected": "ORDER BY",
+    "actual": "order by"
+  },
+  {
+    "question": "Java 中的布尔基本类型叫什么？",
+    "expected": "boolean",
+    "actual": "boolean"
+  },
+  {
+    "question": "二进制 101 对应的十进制数是多少？",
+    "expected": "5",
+    "actual": "6"
+  }
+]
